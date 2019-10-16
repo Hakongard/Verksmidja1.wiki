@@ -3,6 +3,8 @@
 
 * Það þarf að vera hægt að taka lokið og setja aftur á auðveldlega og lokið renni ekki af.
 
+* Ég byrjaði að fá box og stækka það á rétta stærð síðan fékk ég mér hole box og gerði hann aðeins stærri en Arduinoið og groubaði kassana saman. Ég gerði svipað með lokið nema að ég duplicateaði það þannig það væri jafn stórt. Síðan tók ég annað box og gerði hann að hole og groubaði hann við stóra kassan svo það væri nægt rími fyrir innstunguna
+
 ![Mynd](https://github.com/Hakongard/Verksmidja1/blob/master/Screenshots/Screenshot%20(2).png)
 ![mynd](https://github.com/Hakongard/Verksmidja1/blob/master/Screenshots/Screenshot%20(3).png)
 
