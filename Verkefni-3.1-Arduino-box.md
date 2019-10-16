@@ -8,5 +8,7 @@
 
 [Tinkercad teikning](https://www.tinkercad.com/things/lIZjErjOfXU-box)
 
+[3D teikning af hulstrinu](https://github.com/Hakongard/Verksmidja1/blob/master/box%20(1).stl)
+
 
 
