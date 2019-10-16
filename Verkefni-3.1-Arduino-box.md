@@ -3,6 +3,7 @@
 
 * Það þarf að vera hægt að taka lokið og setja aftur á auðveldlega og lokið renni ekki af.
 
+[Tinkercad teikning](https://www.tinkercad.com/things/lIZjErjOfXU-box)
 
 
 
