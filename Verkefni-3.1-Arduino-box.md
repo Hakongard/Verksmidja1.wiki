@@ -3,6 +3,6 @@
 
 * Það þarf að vera hægt að taka lokið og setja aftur á auðveldlega og lokið renni ekki af.
 
- [Mynd af hulstrinu](https://github.com/Hakongard/Verksmidja1/blob/master/Screenshots/Screenshot%20(2).pngur
+
 
 
