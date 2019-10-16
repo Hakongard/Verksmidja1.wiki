@@ -4,6 +4,7 @@
 * Það þarf að vera hægt að taka lokið og setja aftur á auðveldlega og lokið renni ekki af.
 
 ![Mynd](https://github.com/Hakongard/Verksmidja1/blob/master/Screenshots/Screenshot%20(2).png)
+![mynd](https://github.com/Hakongard/Verksmidja1/blob/master/Screenshots/Screenshot%20(3).png)
 
 [Tinkercad teikning](https://www.tinkercad.com/things/lIZjErjOfXU-box)
 
