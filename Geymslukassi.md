@@ -3,4 +3,5 @@
 
 * Það var notað Tabbed Box Maker extension. [Linkur af því](https://github.com/paulh-rnd/TabbedBoxMaker)
 
+* Stilingarnar
 ![Stilingarnar sem voru notaðar](https://github.com/Hakongard/Verksmidja1/blob/master/Screenshot%20(4).png)
