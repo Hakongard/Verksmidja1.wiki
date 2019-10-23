@@ -1,1 +1,1 @@
-# Skýrsla
+# Geymslukassi fyrir verkefni í vinslu
