@@ -4,7 +4,7 @@
 * Það var notað Tabbed Box Maker extension. [Linkur af því](https://github.com/paulh-rnd/TabbedBoxMaker)
 Síðan fór ég í text tool og skrifaði Hakon og lét það á lokið. Eg lengdi líka smá tvö horn svo auðveldara væri að opna
 
-* [Lingurinn af pdf skránni](https://github.com/Hakongard/Verksmidja1/blob/master/HakonLaser.pdf)
+* [Linkurinn af pdf skránni](https://github.com/Hakongard/Verksmidja1/blob/master/HakonLaser.pdf)
 
 * Stilingarnar
 ![Stilingarnar sem voru notaðar](https://github.com/Hakongard/Verksmidja1/blob/master/Screenshot%20(4).png)
