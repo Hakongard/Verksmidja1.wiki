@@ -7,6 +7,8 @@
 
 ![Mynd](https://github.com/Hakongard/Verksmidja1/blob/master/Screenshots/Screenshot%20(2).png)
 ![mynd](https://github.com/Hakongard/Verksmidja1/blob/master/Screenshots/Screenshot%20(3).png)
+
+* Hulstrið með Arduinoið 
 ![mynd](https://github.com/Hakongard/Verksmidja1/blob/master/IMG-6279.JPG)
 
 [Tinkercad teikning](https://www.tinkercad.com/things/lIZjErjOfXU-box)
