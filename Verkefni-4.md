@@ -5,3 +5,4 @@
 4. PMW er aðferð til að draga úr meðaltalafls sem afhent er með rafmagnsmerki, með því að skera það upp í stakan hluta.
  
 [Myndböndin](https://youtu.be/aoCl1NprZII)
+[RGB kóðinn](https://github.com/Hakongard/Verksmidja1/blob/master/sketch_nov11a/sketch_nov11a.ino)
