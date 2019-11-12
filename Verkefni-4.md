@@ -8,3 +8,6 @@
 
 
 [RGB kóðinn](https://github.com/Hakongard/Verksmidja1/blob/master/sketch_nov11a/sketch_nov11a.ino)
+
+
+[Blink kóðinn](https://github.com/Hakongard/Verksmidja1/blob/master/Blink/Blink.ino)
