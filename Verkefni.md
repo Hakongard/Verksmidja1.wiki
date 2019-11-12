@@ -1,1 +1,0 @@
-### Svör við spurningum
