@@ -5,3 +5,6 @@
 
    Í þetta: ![](https://github.com/Hakongard/Verksmidja1/blob/master/Screenshots/Screenshot%20(6)_LI.jpg)
 
+* 5.2 Potentiometer (Analog Input)
+1. ADC breytir 0V-5V (analog) í tölur frá 0-1023 (digital)
+
