@@ -13,5 +13,7 @@
 1. Það þýðir hversu hratt hann á að hafa samskipti, hversu marga bita á sek. Til dæmis 9600 baud er 9600 bitar á sek. Ef þú Hækkar töluna fer samskipti hraðar en það gæti farið of hratt til að höndla það.
 
 * 5.4 Photoresistor (Analog Input)
+1.???????
+
 
  
