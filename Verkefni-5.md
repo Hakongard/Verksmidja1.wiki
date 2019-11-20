@@ -12,6 +12,6 @@
 * 5.3 Using the Serial Monitor 
 1. Það þýðir hversu hratt hann á að hafa samskipti, hversu marga bita á sek. Til dæmis 9600 baud er 9600 bitar á sek. ef þú lækkar töluna fer samskipti hægar en ef þú hækkar hana þá fer það hraðar.
 
-5.4 Photoresistor (Analog Input)
+* 5.4 Photoresistor (Analog Input)
 
  
