@@ -7,4 +7,11 @@
 
 * 5.2 Potentiometer (Analog Input)
 1. ADC breytir 0V-5V (analog) í tölur frá 0-1023 (digital)
+2.  888888888888888
 
+* 5.3 Using the Serial Monitor 
+1. Það þýðir hversu hratt hann á að hafa samskipti, hversu marga bita á sek. Til dæmis 9600 baud er 9600 bitar á sek. ef þú lækkar töluna fer samskipti hægar en ef þú hækkar hana þá fer það hraðar.
+
+5.4 Photoresistor (Analog Input)
+
+ 
