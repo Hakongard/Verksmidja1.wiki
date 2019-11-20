@@ -15,5 +15,7 @@
 * 5.4 Photoresistor (Analog Input)
 1.???????
 
+* 5.5 Ultrasonic Distance Sensor 
+1.
 
  
