@@ -17,5 +17,6 @@
 
 * 5.5 Ultrasonic Distance Sensor 
 1.
+2. Les echo pinan og skilar ferðatíma hlóðbylgjana í micró sek.
 
  
