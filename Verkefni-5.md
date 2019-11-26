@@ -21,8 +21,8 @@
 2. Les echo pinan og skilar ferðatíma hlóðbylgjana í micró sek.
 
 * 5.6 Project 5: Mood Cue (servo motor) 
-1.
-2.
+1. Það þarf rafþéttir því þegar servo mótorinn byrjar að hreyfast dregur hann meiri straum heldur þegar hann er að snúast sem breytir spennu stiginu á brauðbrettinu en rafþétturnar gera þetta jafna það út. En ef þú snýrð þeim öfugt geta þær sprungið.
+2. Servo mótor er sérstakur því hann fer ekki í heilan hring heldur fer í átkveða stöðu og verður þar.
 
 * 5.7 Project 6: Light Theremin (hátalari og ljósviðnám)
 1. Verkahlutfall stjórnar hraða tíðnar til dæmis ef þú lækkar prósentuna þá verður tíðnin lægri.
