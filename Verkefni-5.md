@@ -17,8 +17,7 @@
 1. ???????
 
 * 5.5 Ultrasonic Distance Sensor [video ](https://www.youtube.com/watch?v=_EEp5PXU2ko&feature=youtu.be&fbclid=IwAR28PTwAq49S4MeVRc6v7e2c808OL4OMWh5_L2ikTf4eWjgaDV4Y9TuK9lM)
-1.
-2. Les echo pinan og skilar ferðatíma hlóðbylgjana í micró sek.
+1. Les echo pinan og skilar ferðatíma hlóðbylgjana í micró sek.
 
 * 5.6 Project 5: Mood Cue (servo motor) 
 1. Það þarf rafþéttir því þegar servo mótorinn byrjar að hreyfast dregur hann meiri straum heldur þegar hann er að snúast sem breytir spennu stiginu á brauðbrettinu en rafþétturnar gera þetta jafna það út. En ef þú snýrð þeim öfugt geta þær sprungið.
