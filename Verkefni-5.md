@@ -7,7 +7,7 @@
 
 * 5.2 Potentiometer (Analog Input)[video](https://www.youtube.com/watch?v=DzM7DuQPAdQ&feature=youtu.be&fbclid=IwAR1B8gKNa_JCoEm9tlC46i3JAko-MV_jOFaQLl4T1wv9kREly8TQVTS4JO4)
 1. ADC breytir 0V-5V (analog) í tölur frá 0-1023 (digital)
-2.  888888888888888
+2.  Þá þarf analog pinninn ekki að þýða. 
 
 * 5.3 Using the Serial Monitor [video](https://www.youtube.com/watch?v=HjbXj9E52-I&feature=youtu.be&fbclid=IwAR2Lcrxxy9uyl5v_Xhnd1rr8e2UbZqiEvOr5rAkfJGav4TkO0_sECCMAtXM)
 1. Það þýðir hversu hratt hann á að hafa samskipti, hversu marga bita á sek. Til dæmis 9600 baud er 9600 bitar á sek. Ef þú Hækkar töluna fer samskipti hraðar en það gæti farið of hratt til að höndla það.
