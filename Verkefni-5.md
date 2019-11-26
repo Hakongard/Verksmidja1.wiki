@@ -20,4 +20,12 @@
 1.
 2. Les echo pinan og skilar ferðatíma hlóðbylgjana í micró sek.
 
+* 5.6 Project 5: Mood Cue (servo motor) 
+1.
+2.
+
+* 5.7 Project 6: Light Theremin (hátalari og ljósviðnám)
+1. Verkahlutfall stjórnar hraða tíðnar til dæmis ef þú lækkar prósentuna þá verður tíðnin lægri.
+2. Tíðni er mæld í Hertz til dæmi ef 440 Hz tónn fer 440 tímabil á hverri sek.
+
  
